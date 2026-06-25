@@ -1,4 +1,4 @@
-NAME = iter
+NAME = Span
 
 CXX = c++
 CXXFLAGS = -Wall -Werror -Wextra -std=c++20
@@ -7,9 +7,9 @@ SRC_DIR = src/
 OBJ_DIR = obj/
 
 INCLUDES = -I ./inc
-HEADERS = inc/iter.hpp
+HEADERS = inc/Span.hpp
 
-SRCS = src/main.cpp
+SRCS = src/main.cpp src/Span.cpp
 OBJS = $(patsubst $(SRC_DIR)%.cpp,$(OBJ_DIR)%.o,$(SRCS))
 .SECONDARY: $(OBJS)
 
