@@ -36,7 +36,7 @@ int Span::longestSpan() const{
 
 int Span::shortestSpan() const{
 	if(_cont.size() < 2)
-		throw std::runtime_error("Cannot find longest span");
+		throw std::runtime_error("Cannot find shortest span");
 	std::vector<int> temp(_cont);
 	std::sort(temp.begin(), temp.end());
 
